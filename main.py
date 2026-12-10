@@ -54,7 +54,6 @@ def main():
 
     out_dir = resolve_output_dir()
     os.makedirs(out_dir, exist_ok=True)
-    os.chmod(out_dir, 0o755)
 
     out_path = os.path.join(out_dir, "entry.txt")
     with open(out_path, "w", encoding="utf-8", newline="") as handle:
